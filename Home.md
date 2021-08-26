@@ -1,1 +1,1 @@
-Welcome to the dedo wiki!
+Welcome to the dedo documentation!
