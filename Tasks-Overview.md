@@ -1,3 +1,4 @@
-TODO:
-* GIF and explaination of each task
-* Explain Randomized Tasks
+## `-v0` Randomized environment
+## Static Tasks
+## Procedural generated tasks
+## Additional Dataset (Sewing Dataset)
