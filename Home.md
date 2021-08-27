@@ -1,7 +1,7 @@
 ### Welcome to the DEDO documentation!
-For Installation please refer to [Installation Instructions](Installation)
+For Installation please refer to the [Installation Instructions](Installation)
 
-To get started with basic usage examples, please refer to [User Guide](Usage-guide)
+To get started with basic usage examples, please refer to the [User Guide](Usage-guide)
 
 For the full run arguments, please refer to  [Arguments References](Arguments-References)
 
