@@ -1,3 +1,4 @@
+![DEDO  - Dynamic Environments with Deformable Objects](../misc/imgs/header.jpg)
 ### Welcome to the DEDO documentation!
 For Installation please refer to the [Installation Instructions](wiki/Installation)
 
