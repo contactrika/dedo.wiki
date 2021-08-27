@@ -1,7 +1,7 @@
 ## Basic example _(dedo.demo)_
-We provide a very simple way to quickly visualize [every single task](../Tasks-Overview) and deformable object that comes with DEDO. 
+We provide a very simple way to quickly visualize [every single task](Tasks-Overview) and deformable object that comes with DEDO. 
 `dedo.demo` is a basic example with allows one to load all tasks with a basic preset policy (drag object forward).
-Here is an example to visualize the HangBag task. To see the full list of arguments, please refer to [Arguments Reference](../Arguments-Reference)
+Here is an example to visualize the HangBag task. To see the full list of arguments, please refer to [Arguments Reference](Arguments-Reference)
 
 ```
 python -m dedo.demo --env=HangBag-v1 --viz --debug
@@ -23,17 +23,17 @@ python -m dedo.run_rl_sb3 --env=HangGarment-v0 \
 ```
 Initiates a training `HangGarment-v0` with Stable Baselines 3's PPO implementation with 8 vectorized environments.
 
-For more configuration, please refer to [Arguments Reference](../Arguments-Reference). For a list of tasks, refer to [Tasks Overview](../Tasks-Overview)
+For more configuration, please refer to [Arguments Reference](Arguments-Reference). For a list of tasks, refer to [Tasks Overview](Tasks-Overview)
 
 ### Ray RLLib _(dedo.run_rllib)_
-`dedo/run_rllib.py` is an example of using DEDO environment with [RLLib](https://docs.ray.io/en/latest/rllib.html).  To see the full list of arguments, please refer to [Arguments Reference](../Arguments-Reference)
+`dedo/run_rllib.py` is an example of using DEDO environment with [RLLib](https://docs.ray.io/en/latest/rllib.html).  To see the full list of arguments, please refer to [Arguments Reference](Arguments-Reference)
 
 ```
 python -m dedo.run_rllib --env=HangGarment-v0 \
     --logdir=/tmp/dedo --num_play_runs=3 --rl_algo=PPO --viz --debug
 ```
 Initiates a training `HangGarment-v0` with RLLib's PPO implementation with 8 vectorized environments.
-For a list of supported algorithms and additional configuration, please refer to [Arguments Reference](../Arguments-Reference). For a list of tasks, refer to [Tasks Overview](../Tasks-Overview)
+For a list of supported algorithms and additional configuration, please refer to [Arguments Reference](Arguments-Reference). For a list of tasks, refer to [Tasks Overview](Tasks-Overview)
 
 ### Visualize Results 
 One can visualize the training results through tensorboard
@@ -57,7 +57,7 @@ This example is useful for users who would like to collect samples for self-supe
 python -m dedo.run_svae --env=HangGarment-v0 \
     --logdir=/tmp/dedo --num_play_runs=3 --unsup_algo=SVAE --viz --debug
 ```
-For a list of supported algorithms and additional configuration, please refer to [Arguments Reference](../Arguments-Reference). For a list of tasks, refer to [Tasks Overview](../Tasks-Overview)
+For a list of supported algorithms and additional configuration, please refer to [Arguments Reference](Arguments-Reference). For a list of tasks, refer to [Tasks Overview](Tasks-Overview)
 
 ## Preset demonstrations _(dedo.demo_preset)_
 DEDO provides a set of hardcoded trajectories that show the completion of each task. This helps users to visualize the
@@ -71,7 +71,7 @@ python -m dedo.demo_preset  --env=HangBag-v1 --viz --debug
 ```
 
 Since trajectories are hard coded, so not all objects have a preset. Detailed trajectory information can be found in `dedo/utils/preset_info.py`
-For a list of supported algorithms and additional configuration, please refer to [Arguments Reference](../Arguments-Reference). For a list of tasks, refer to [Tasks Overview](../Tasks-Overview)
+For a list of supported algorithms and additional configuration, please refer to [Arguments Reference](Arguments-Reference). For a list of tasks, refer to [Tasks Overview](Tasks-Overview)
 
 
 ## Data Collection _(dedo.datacollect)_
