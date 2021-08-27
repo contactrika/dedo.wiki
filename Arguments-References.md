@@ -118,7 +118,7 @@ Texture file for the plane (floor)
 `--use_random_textures`
 Randomly selecting a texture for the rigid obj, deformable obj and floor from the texture folder
 
-## Camera args.
+## Camera args
 
 `--cam_resolution	 CAM_RESOLUTION`
 RGB camera resolution in pixels (both with and height). Use 'none' to get only anchor positions as observation.
@@ -126,7 +126,7 @@ RGB camera resolution in pixels (both with and height). Use 'none' to get only a
 `--cam_viewmat	 distance pitch yaw posX posY posZ`
 Generate the view matrix for rendering camera (not the debug camera). [distance, pitch, yaw, posX, posY, posZ]
 
-## Training args.
+## Training args
 
 These args are shared by `dedo.run_rl_sb3`,`dedo.run_rllib`, `dedo.run_svae`
 
