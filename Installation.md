@@ -14,7 +14,7 @@ Supported operating systems: `Linux/BSD`,`MacOS`, `Windows*` _(windows support i
 ```
 git clone https://github.com/contactrika/dedo
 cd dedo
-pip install numpy  # important: Nessasary for compiling numpy-enabled PyBullet
+pip install numpy  # important: necessary for compiling numpy-enabled PyBullet
 pip install -e .
 ```
 
