@@ -26,7 +26,7 @@ HangBag contains a set of 108 bag meshes. These bags have varying geometry but i
 `HangBag-v[1-108]`: Selects from one of the 108 bags
 
 ![images/imgs/hang_bags_annotated.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/hang_bags_annotated.jpg?raw=true)
-![images/imgs/hang_bags_annotated.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/zehang_bags.png?raw=true)
+![images/imgs/hang_bags_annotated.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/zehang_bags.jpg?raw=true)
 
 
 ### HangGarment
