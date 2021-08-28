@@ -128,10 +128,13 @@ python -m dedo.demo_preset --env=Mask-v1 --viz
 `Mask-v0`, `Mask-v[1-5]`: a few texture variants shown below:
 ![images/imgs/dress_garment.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/mask_0.jpg?raw=true)
 
-## Loading the Sewing Dataset (M.Korosteleva, 2021)
-We have tested Dedo on a dataset of 22,000 garments. Maria Korosteleva and Sung-Hee Lee. [Generating Datasets of 3D Garments with Sewing Patterns](https://openreview.net/forum?id=Pq8FBz0gZHY). In Conference on Neural Information Processing Systems, Datasets and Benchmarks Track (Round 1), 2021
+## Loading the Sewing Patterns Dataset
 
-However, this dataset is using highly dense meshes, thus we process this dataset in Blender to reduce the vertices count. To do so: 
+We tested DEDO on a dataset from Maria Korosteleva and Sung-Hee Lee. [Generating Datasets of 3D Garments with Sewing Patterns](https://openreview.net/forum?id=Pq8FBz0gZHY). In Conference on Neural Information Processing Systems, Datasets and Benchmarks Track (Round 1), 2021
+
+This dataset includes over 22000 garments. However, this dataset is using highly dense meshes, thus we process this dataset in Blender to reduce the vertices count. 
+
+To do so: 
 
 0. Make sure the latest version of Blender is installed 
 1. Download the dataset from [author's Dropbox](https://www.dropbox.com/sh/s7np66uisrr5g3k/AAA9mBUMNs2hLQpGio-Uu2O1a/Dataset%20of%20Garments%20with%20Patterns?dl=0&subfolder_nav_tracking=1)
