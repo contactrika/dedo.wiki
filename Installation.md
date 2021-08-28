@@ -7,7 +7,7 @@ Here, a conda example is provided:
 conda create --name DEDO python=3.7
 conda activate DEDO
 ```
-Supported operating systems: `Linux/BSD`,`MacOS`, `Windows*` _(windows support is not tested)_
+Supported operating systems: `Linux/BSD`,`MacOS`, `Windows*` _(windows support has not been tested)_
 
 ## Installing DEDO
 
