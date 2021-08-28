@@ -24,8 +24,9 @@ To enable recording/logging videos install ffmpeg:
 sudo apt-get install ffmpeg
 ```
 
-## Troubleshoot
-* Compilation error while installing PyBullet
+## Troubleshooting
+
+* Compilation errors while installing PyBullet
 
 Please ensure that GCC and G++ are both installed. In conda + linux, one can install the latest version of [gxx](https://anaconda.org/anaconda/gxx_linux-64)
 
