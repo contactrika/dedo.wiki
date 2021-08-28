@@ -1,9 +1,4 @@
-
-
-
-
-## Static Tasks
-See more in **[Task Overview](https://github.com/yonkshi/dedo_assets/tree/main/assets/rview)**
+## Tasks
 
 We provide a set of 10 tasks involving deformable objects, most tasks contains 5 handmade deformable objects. 
 There are also two procedurally generated tasks, `ButtonProc` and `HangProcCloth`, in which the deformable objects are procedurally generated. 
@@ -24,35 +19,38 @@ in `v0`).
 ```
 python -m dedo.demo_preset --env=HangBag-v1 --viz
 ```
-`HangBag-v0`: selects one of 108 bag meshes; randomized textures
+HangBag contains a set of 108 bag meshes. These bags have varying geometry but identical in topology. E.g. size of the handle bar, height of the body etc. 
 
-`HangBag-v[1-3]`: three bag versions with textures shown below:
+`HangBag-v0`: Randomly selects one of 108 bag meshes; randomized textures
 
-![images/imgs/hang_bags_annotated.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/images/imgs/hang_bags_annotated.jpg?raw=true)
+`HangBag-v[1-108]`: Selects from one of the 108 bags
+
+![images/imgs/hang_bags_annotated.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/hang_bags_annotated.jpg?raw=true)
+![images/imgs/hang_bags_annotated.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/zehang_bags.png?raw=true)
 
 
 ### HangGarment
-![images/gifs/HangGarment-v1.gif](images/gifs/HangGarment-v1_0.gif)
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/HangGarment-v1_0.gif?raw=true)
 ```
 python -m dedo.demo_preset --env=HangGarment-v1 --viz
 ```
 `HangGarment-v0`: hang garment with randomized textures 
 (a few examples below):
 
-![images/gifs/HangGarment-v1.gif](images/gifs/HangGarment-v1_0.gif)
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/HangGarment-v1_0.gif?raw=true)
 
 `HangGarment-v[1-5]`: 5 apron meshes and texture combos shown below:
 
-![images/imgs/hang_garments_5.jpg](images/imgs/hang_garments_5.jpg)
+![images/imgs/hang_garments_5.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/hang_garments_5.jpg?raw=true)
 
 
 `HangGarment-v[6-10]`: 5 shirt meshes and texture combos shown below:
 
-![images/imgs/hang_shirts_5.jpg](images/imgs/hang_shirts_5.jpg)
+![images/imgs/hang_shirts_5.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/hang_shirts_5.jpg?raw=true)
 
 
 ### HangProcCloth
-![images/gifs/HangGarment-v1.gif](images/gifs/HangProcCloth-v1_0.gif)
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/HangProcCloth-v1_0.gif?raw=true)
 ```
 python -m dedo.demo_preset --env=HangProcCloth-v1 --viz
 ```
@@ -61,10 +59,10 @@ procedurally generated cloth with 1 and 2 holes.
 
 `HangProcCloth-v[1-2]`: same, but with either 1 or 2 holes
 
-![images/imgs/hang_proc_cloth.jpg](images/imgs/hang_proc_cloth.jpg)
+![images/imgs/hang_proc_cloth.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/hang_proc_cloth.jpg?raw=true)
 
 ### Buttoning
-![images/gifs/HangGarment-v1.gif](images/gifs/Button-v1_0.gif)
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/Button-v1_0.gif?raw=true)
 ```
 python -m dedo.demo_preset --env=Button-v1 --viz
 ```
@@ -73,26 +71,26 @@ python -m dedo.demo_preset --env=Button-v1 --viz
 
 `ButtonProc-v[1-2]`: procedurally generated cloth, 1 or two holes.
 
-![images/imgs/button_proc.jpg](images/imgs/button_proc.jpg)
+![images/imgs/button_proc.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/button_proc.jpg?raw=true)
 
 `Button-v0`: randomized textures, but fixed cloth and button positions.
 
 `Button-v1`:  fixed cloth and button positions with one texture 
 (see image below):
 
-![images/imgs/button.jpg](images/imgs/button.jpg)
+![images/imgs/button.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/button.jpg?raw=true)
 
 
 ### Hoop
-![images/gifs/HangGarment-v1.gif](images/gifs/Hoop-v1_0.gif)
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/Hoop-v1_0.gif?raw=true)
 ```
 python -m dedo.demo_preset --env=Hoop-v1 --viz
 ```
 `Hoop-v0`: randomized textures
 `Hoop-v1`: pre-selected textures
-![images/imgs/hoop_and_lasso.jpg](images/imgs/hoop_and_lasso.jpg)
+![images/imgs/hoop_and_lasso.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/hoop_and_lasso.jpg?raw=true)
 ### Lasso
-![images/gifs/HangGarment-v1.gif](images/gifs/Lasso-v1_0.gif)
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/Lasso-v1_0.gif?raw=true)
 ```
 python -m dedo.demo_preset --env=Lasso-v1 --viz
 ```
@@ -103,25 +101,25 @@ python -m dedo.demo_preset --env=Lasso-v1 --viz
 
 
 ### DressBag
-![images/gifs/HangGarment-v1.gif](images/gifs/DressBag-v1_0.gif)
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/DressBag-v1_0.gif?raw=true)
 ```
 python -m dedo.demo_preset --env=DressBag-v1 --viz
 ```
 `DressBag-v0`, `DressBag-v[1-5]`: demo for `-v1` shown below
 
-![images/imgs/dress_bag.jpg](images/imgs/dress_bag.jpg)
+![images/imgs/dress_bag.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/dress_bag.jpg?raw=true)
 
 Visualizations of the 5 backpack mesh and texture variants for `DressBag-v[1-5]`:
 
-![images/imgs/backpack_meshes.jpg](images/imgs/backpack_meshes.jpg)
+![images/imgs/backpack_meshes.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/backpack_meshes.jpg?raw=true)
 ### DressGarment
-![images/gifs/HangGarment-v1.gif](images/gifs/DressGarment-v1_0.gif)
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/DressGarment-v1_0.gif?raw=true)
 ```
 python -m dedo.demo_preset --env=DressGarment-v1 --viz
 ```
 `DressGarment-v0`, `DressGarment-v[1-5]`: demo for `-v1` shown below
 
-![images/imgs/dress_garment.jpg](images/imgs/dress_garment.jpg)
+![images/imgs/dress_garment.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/dress_garment.jpg?raw=true)
 
 ### Mask
 
