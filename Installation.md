@@ -9,7 +9,7 @@ conda activate DEDO
 ```
 Supported operating systems: `Linux/BSD`,`MacOS`, `Windows*` _(windows support is not tested)_
 
-## Install DEDO
+## Installing DEDO
 
 ```
 git clone https://github.com/contactrika/dedo
