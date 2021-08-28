@@ -1,3 +1,4 @@
+
 ## Basic example _(dedo.demo)_
 We provide a very simple way to quickly visualize [every single task](Tasks-Overview) and deformable object that comes with DEDO. 
 `dedo.demo` is a basic example with allows one to load all tasks with a basic preset policy (drag object forward).
@@ -7,11 +8,12 @@ Here is an example to visualize the HangBag task. To see the full list of argume
 python -m dedo.demo --env=HangBag-v1 --viz --debug
 ```
 
+## DEDO Architectures
+![assets/imgs/header.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/dedo%20architecture.png?raw=true)
+
 ## Reinforcement Learning Runner Examples
 DEDO provides two examples of integrating and training with popular Reinforcement Learning libraries
 ### Stable Baseline 3 _(dedo.run_rl_sb3)_
-
-TODO - ADD GIFs
 
 `dedo.run_rl_sb3` is an example of using DEDO environment with [Stable Baselines 3](https://github.com/DLR-RM/stable-baselines3) 
 for training with various popular RL algorithms. 
@@ -49,7 +51,7 @@ DEDO uses the standard OpenAI Gym interface, so it can easily adapted to any imp
 
 ## VAE Runner Example _(dedo.run_svae)_
 
-TODO Add Images 
+
 
 DEDO provides an example for training a few different flavors of Variational Autoencoder networks (VAE, SVAE, PRED and DSA). 
 This example is useful for users who would like to collect samples for self-supervised learning or representation learning.
@@ -65,7 +67,7 @@ objective of each task as well as potentially useful for expert demostration bas
 
 For example
 
-TODO Add Gif
+![images/gifs/HangGarment-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/HangBag-v1_0.gif?raw=true)
 ```
 python -m dedo.demo_preset  --env=HangBag-v1 --viz --debug
 ```

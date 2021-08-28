@@ -11,3 +11,4 @@ For the full list of available configuration/command-line arguments, please refe
 
 For advanced topics such as customization, please refer to  [Customization](wiki/Customization)
 
+![assets/imgs/header.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/dedo%20architecture.png?raw=true)
