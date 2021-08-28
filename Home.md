@@ -1,4 +1,4 @@
-[[assets/imgs/header.jpg|test]]
+![assets/imgs/header.jpg](assets/imgs/header.jpg)
 ### Welcome to the DEDO documentation!
 For Installation please refer to the [Installation Instructions](wiki/Installation)
 
