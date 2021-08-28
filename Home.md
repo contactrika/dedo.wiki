@@ -1,4 +1,4 @@
-[[https://github.com/yonkshi/MultiDigitMNIST/blob/master/asset/examples/10/0_10.png|test]]\
+[[images/imgs/header.jpg|test]]
 ### Welcome to the DEDO documentation!
 For Installation please refer to the [Installation Instructions](wiki/Installation)
 
