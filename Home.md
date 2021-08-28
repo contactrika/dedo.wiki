@@ -5,6 +5,9 @@ For Installation please refer to the [Installation Instructions](wiki/Installati
 
 To get started with basic usage examples, please refer to the [User Guide](wiki/User-guide)
 
+To see all available tasks, please refer to  [Tasks Overview](wiki/Tasks-Overview)
+
 For the full list of available configuration/command-line arguments, please refer to [Arguments Reference](wiki/Arguments-Reference)
 
 For advanced topics such as customization, please refer to  [Customization](wiki/Customization)
+
