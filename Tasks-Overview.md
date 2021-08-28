@@ -130,7 +130,7 @@ python -m dedo.demo_preset --env=Mask-v1 --viz
 
 ## Loading the Sewing Patterns Dataset
 
-We tested DEDO on a dataset from Maria Korosteleva and Sung-Hee Lee. [Generating Datasets of 3D Garments with Sewing Patterns](https://openreview.net/forum?id=Pq8FBz0gZHY). In Conference on Neural Information Processing Systems, Datasets and Benchmarks Track (Round 1), 2021
+We tested DEDO on a dataset from [Generating Datasets of 3D Garments with Sewing Patterns](https://openreview.net/forum?id=Pq8FBz0gZHY). Maria Korosteleva and Sung-Hee Lee. In Conference on Neural Information Processing Systems, Datasets and Benchmarks Track (Round 1), 2021
 
 This dataset includes over 22000 garments. However, this dataset is using highly dense meshes, thus we process this dataset in Blender to reduce the vertices count. 
 
