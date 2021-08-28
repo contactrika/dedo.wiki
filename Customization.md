@@ -68,13 +68,13 @@ python -m dedo.demo --env=HangGarment-v0 --viz --debug \
    --other_anchor_init_pos 0.10 0.40 0.70
 ```
 
-# Closest Anchor Grabbing
+# Grabbing the Closest Anchor
 Not all objects have anchor points annotated, for example the Sewing Database which has 22,000 unannotated objects. 
 Therefore we provide a mechanism for DEDO to grab on to the closest vertex given initial anchor point. 
 This is done through `--anchor_init_pos` and `--other_anchor_init_pos` flags, for more info pleae refer to the [Anchor/grasping args section of Argument Reference](Arguments-Reference#anchorgrasping-args) .
 _Note that these flags will be ignored if ground truth is given `deform_anchor_vertices` is provided._
 
-# Customize Scene
+# Customizing the Scene
 DEDO also supports easy addition of custom scenes.
 Scene setup is stored in `SCENE_INFO` dictionary. 
 Below is an annotated example of the `DressGarment` scene setup
@@ -101,8 +101,6 @@ SCENE_INFO = {
     },
 }
 ```
-Scenes support custom 
 
 # Under the hood
-As one can notice, many of the configuration in `DEFORM_DICT` are identical to that of the [run arguments](Arugments-Reference#softbody-args). This is because DEFORM 
-is eventually merged into the `args` object given by the ArgParser. In theory, one can preset any args inside DEFORM_DICT dictionary for any object. 
+As one can notice, many of the configuration in `DEFORM_DICT` are identical to that of the [run arguments](Arugments-Reference#softbody-args). This is because DEFORM is eventually merged into the `args` object given by the ArgParser. In theory, one can preset any args inside DEFORM_DICT dictionary for any object. 
