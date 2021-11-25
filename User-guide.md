@@ -8,7 +8,12 @@ Here is an example to visualize the HangBag task. To see the full list of argume
 python -m dedo.demo --env=HangBag-v1 --viz --debug
 ```
 
+<<<<<<< HEAD
 ## DEDO Architectures
+=======
+## DEDO Architecture
+
+>>>>>>> 2d07d5b41210ddbb4acd09a41eb13fde42b7217a
 ![assets/imgs/header.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/dedo%20architecture.png?raw=true)
 
 ## Reinforcement Learning Runner Examples
