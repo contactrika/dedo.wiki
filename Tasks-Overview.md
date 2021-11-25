@@ -127,7 +127,14 @@ python -m dedo.demo_preset --env=Mask-v1 --viz
 
 `Mask-v0`, `Mask-v[1-5]`: a few texture variants shown below:
 ![images/imgs/dress_garment.jpg](https://github.com/yonkshi/dedo_assets/blob/main/assets/imgs/mask_0.jpg?raw=true)
+## Robotics Tasks
 
+### HangGarmentRobot
+```
+python -m dedo.demo_preset --env=HangGarmentRobot-v1 --viz
+```
+`HangGarmentRobot-v1`: A environment for demonstrating integration with Franka Robot Arm
+![images/gifs/HangGarmentRobot-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gif/HangGarmentRobot-v1.gif?raw=true)
 ## Loading the Sewing Patterns Dataset
 
 We tested DEDO on a dataset from [Generating Datasets of 3D Garments with Sewing Patterns](https://openreview.net/forum?id=Pq8FBz0gZHY). Maria Korosteleva and Sung-Hee Lee. In Conference on Neural Information Processing Systems, Datasets and Benchmarks Track (Round 1), 2021
