@@ -134,7 +134,7 @@ python -m dedo.demo_preset --env=Mask-v1 --viz
 python -m dedo.demo_preset --env=HangGarmentRobot-v1 --viz
 ```
 `HangGarmentRobot-v1`: A environment for demonstrating integration with Franka Robot Arm
-![images/gifs/HangGarmentRobot-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gif/HangGarmentRobot-v1.gif?raw=true)
+![images/gifs/HangGarmentRobot-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/HangGarmentRobot-v1.gif?raw=true)
 
 
 ### HangGarmentRobot
