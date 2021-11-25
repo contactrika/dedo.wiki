@@ -137,7 +137,13 @@ python -m dedo.demo_preset --env=HangGarmentRobot-v1 --viz
 ![images/gifs/HangGarmentRobot-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/HangGarmentRobot-v1.gif?raw=true)
 
 
-### HangGarmentRobot
+### FoodPacking
+```
+python -m dedo.demo_preset --env=FoodPacking-v1 --viz
+```
+`FoodPacking-v[0-3]`: Demonstrating robotic manipulation of pushing [YCB objects](https://www.ycbbenchmarks.com/)
+
+![images/gifs/FoodPacking-v1.gif](https://github.com/yonkshi/dedo_assets/blob/main/assets/gifs/FoodPacking-v1.gif?raw=true)
 
 ## Loading the Sewing Patterns Dataset
 
